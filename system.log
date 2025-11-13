@@ -1,0 +1,10 @@
+2025-09-22 17:08:44 INFO  [main] com.webapp.java.JavaApplicationTests - Starting JavaApplicationTests using Java 17.0.12 on DESKTOP-DL2S3DI with PID 16360 (started by LENOVO in D:\VKC UI\vkcCore\billing_app\billing_app)
+2025-09-22 17:08:44 INFO  [main] com.webapp.java.JavaApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:08:47 WARN  [main] o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 5630d813-4275-4901-a345-7e8539e1dc1d
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-09-22 17:08:49 INFO  [main] o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@38d80d65, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5403799b, org.springframework.security.web.context.SecurityContextPersistenceFilter@479111ba, org.springframework.security.web.header.HeaderWriterFilter@79d82f66, org.springframework.web.filter.CorsFilter@5a0e0886, org.springframework.security.web.authentication.logout.LogoutFilter@4da39ca9, com.webapp.java.security.JwtAuthenticationFilter@3ad8717d, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@68699afc, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@273a5a8a, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4293e066, org.springframework.security.web.session.SessionManagementFilter@493b01ef, org.springframework.security.web.access.ExceptionTranslationFilter@6d33a66e, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@3b24087d]
+2025-09-22 17:08:49 INFO  [main] com.webapp.java.JavaApplicationTests - Started JavaApplicationTests in 6.136 seconds (JVM running for 8.006)
